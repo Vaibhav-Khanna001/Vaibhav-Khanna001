@@ -1,6 +1,6 @@
 # Vaibhav Khanna
 
-**Backend and full-stack engineer.** I build systems where concurrency and data correctness are the hard part, and I back each claim with a test that would fail if it were false.
+**Backend and Full-Stack Engineer.** I build systems where concurrency and data correctness are the hard part, and I back each claim with a test that would fail if it were false.
 
 SDE Intern at **TMRW, Aditya Birla Fashion & Retail** · B.Tech CSE at **IIIT Nagpur**, class of 2027 · Bangalore
 
