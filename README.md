@@ -52,7 +52,7 @@ A hospital verifies each request; compatible, eligible donors nearby are alerted
 | Project | What it is | Stack |
 |---|---|---|
 | [InductL](https://github.com/Vaibhav-Khanna001/InductL_Compiler) | A language where promises are part of the syntax: the compiler proves `ensure balance >= 0` on every path, or refuses to compile | C++ · Flex · Bison |
-| [CodeSphere](https://github.com/Vaibhav-Khanna001/CodeSphere) | Online judge that runs untrusted C++, Java and Python in isolated containers | React · Express · MongoDB · Docker |
+| [CodeSphere](https://github.com/Vaibhav-Khanna001/CodeSphere) | Online judge that runs untrusted C++, Java and Python in a locked-down Docker sandbox | React · Express · MongoDB · Docker |
 | [Fraud Detection](https://github.com/Vaibhav-Khanna001/Fraud-Detection) | Four ways to handle rare fraud, compared on two datasets: 95% precision and 82% recall on real card payments | Python · XGBoost · scikit-learn |
 | [SDE Prep Tracker](https://github.com/Vaibhav-Khanna001/SDE-DashBoard) | A 138-topic interview tracker, built as a test bed for the React Compiler | React 19 · TypeScript · Vite |
 | [Portfolio](https://github.com/Vaibhav-Khanna001/MyPortfolio) | Interactive figures driven by tested models, ink and paper themes, 140+ tests | React 19 · Vite · Playwright |
